@@ -1,0 +1,475 @@
+<div id="giftgtm-review" lang="pl" aria-label="giftGTM, podgląd rekomendacji">
+  <style>
+    #giftgtm-review {
+      --paper:light-dark(#fff,#212127);
+      --ink:light-dark(#20202d,#f6f5fc);
+      --quiet:light-dark(#616375,#b7b7c8);
+      --hair:light-dark(#e4e3eb,#41414e);
+      --violet:light-dark(#593eb1,#c6b7ff);
+      --tint:light-dark(#f1eeff,#35314b);
+      --ok:light-dark(#12654f,#88e1be);
+      --gap:clamp(16px,3.3cqi,30px);
+      container-type:inline-size;
+      font:14px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--ink);
+      background:var(--paper);
+      border:1px solid var(--hair);
+      border-radius:19px;
+      overflow-wrap:anywhere;
+    }
+    #giftgtm-review * {box-sizing:border-box}
+    #giftgtm-review [hidden] {display:none!important}
+    #giftgtm-review :is(h2,h3,p,figure) {margin:0;color:inherit}
+    #giftgtm-review button {
+      font:inherit; letter-spacing:inherit; color:inherit; background:none;
+      padding:0; border:0; border-radius:0; min-height:44px;
+    }
+    #giftgtm-review :is(button,summary) {cursor:pointer}
+    #giftgtm-review :is(button,summary):focus-visible {
+      outline:3px solid var(--violet);outline-offset:-3px
+    }
+    #giftgtm-review svg {
+      display:block;flex:none;width:18px;height:18px;fill:none;stroke:currentColor;
+      stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round
+    }
+    #giftgtm-review .line {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    #giftgtm-review .mast {
+      display:flex;align-items:center;gap:8px 18px;
+      padding:17px var(--gap) 13px;flex-wrap:wrap
+    }
+    #giftgtm-review .brand {font-size:21px;font-weight:720;letter-spacing:-.9px;line-height:1.2}
+    #giftgtm-review .brand svg {color:var(--violet);width:29px;height:29px}
+    #giftgtm-review .demo {
+      font-size:11px;letter-spacing:0;font-weight:550;line-height:20px;
+      color:var(--quiet);border:1px solid var(--hair);border-radius:6px;padding:0 6px
+    }
+    #giftgtm-review .summary {font-size:13px;color:var(--quiet);font-variant-numeric:tabular-nums}
+    #giftgtm-review .summary b {color:var(--ink);font-weight:650}
+    #giftgtm-review .people {
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));
+      gap:6px;padding:0 var(--gap);border-bottom:1px solid var(--hair)
+    }
+    #giftgtm-review .person {
+      display:flex;align-items:center;justify-content:center;gap:10px;
+      padding:13px 5px 12px;border-radius:11px 11px 0 0;
+      text-align:left;position:relative
+    }
+    #giftgtm-review .person[aria-pressed=true] {background:var(--tint);color:var(--violet)}
+    #giftgtm-review .person[aria-pressed=true]::after {
+      content:"";position:absolute;inset:auto 0 -1px;height:3px;
+      border-radius:3px;background:var(--violet)
+    }
+    #giftgtm-review .person b {display:block;font-size:14px;font-weight:620;letter-spacing:-.25px}
+    #giftgtm-review .person small {display:block;color:var(--quiet);font-size:12px;margin-top:1px}
+    #giftgtm-review .monogram {
+      display:grid;place-items:center;flex:none;width:34px;height:34px;
+      background:color-mix(in srgb,var(--quiet) 11%,var(--paper));border-radius:50%;
+      font-size:12px;font-weight:600;letter-spacing:-.3px
+    }
+    #giftgtm-review .person[aria-pressed=true] .monogram {background:var(--violet);color:var(--paper)}
+    #giftgtm-review .feature {
+      display:grid;grid-template-columns:var(--picture,45%) minmax(0,1fr);
+      align-items:center;gap:var(--gap);padding:var(--gap)
+    }
+    #giftgtm-review .photo {
+      position:relative;display:block;width:100%;border-radius:var(--corners,15px);
+      background:var(--tint);overflow:hidden
+    }
+    #giftgtm-review .photo img {display:block;width:100%;aspect-ratio:1;object-fit:contain}
+    #giftgtm-review .photo span {
+      position:absolute;bottom:10px;left:10px;
+      padding:4px 8px;font-size:11px;border-radius:6px;background:var(--paper)
+    }
+    #giftgtm-review .photo svg {
+      position:absolute;right:10px;bottom:10px;width:32px;height:32px;
+      padding:7px;background:var(--paper);border-radius:50%
+    }
+    #giftgtm-review .feature:has(.photo[aria-expanded=true]) {grid-template-columns:1fr}
+    #giftgtm-review .photo[aria-expanded=true] {max-width:660px;margin:auto}
+    #giftgtm-review .photo[aria-expanded=true] span {font-size:13px}
+    #giftgtm-review .date-art {
+      display:grid;aspect-ratio:1;place-content:center;text-align:center;
+      color:var(--violet);background:var(--tint);border-radius:var(--corners,15px);
+      font-size:clamp(18px,3cqi,28px);font-weight:550;letter-spacing:-.6px
+    }
+    #giftgtm-review .date-art b {font-weight:650;letter-spacing:-.08em;font-size:clamp(78px,17cqi,145px);line-height:1.07}
+    #giftgtm-review .when {color:var(--violet);font-size:13px;font-weight:560}
+    #giftgtm-review h2 {
+      font-size:clamp(22px,3.5cqi,30px);letter-spacing:-.038em;line-height:1.13;
+      text-wrap:balance;font-weight:680;margin:10px 0 18px
+    }
+    #giftgtm-review h3 {font-size:15px;line-height:1.35;font-weight:650;letter-spacing:-.3px;margin-bottom:5px}
+    #giftgtm-review .need {color:var(--quiet)}
+    #giftgtm-review .reason {
+      margin-top:10px;padding-left:12px;border-left:3px solid var(--violet);
+      font-weight:500;line-height:1.45
+    }
+    #giftgtm-review .terms {
+      display:grid;grid-template-columns:1fr .75fr 1fr;gap:10px;
+      border-block:1px solid var(--hair);padding:16px 0;margin-inline:var(--gap)
+    }
+    #giftgtm-review .terms section {display:grid;align-content:start;gap:1px}
+    #giftgtm-review .terms section+section {padding-left:clamp(12px,3cqi,28px);border-left:1px solid var(--hair)}
+    #giftgtm-review .terms .line {color:var(--quiet);font-size:13px;gap:6px}
+    #giftgtm-review .terms svg {width:16px;height:16px}
+    #giftgtm-review .terms b {font-size:21px;letter-spacing:-.65px;font-weight:640;line-height:1.45;font-variant-numeric:tabular-nums}
+    #giftgtm-review .terms small {font-size:12px;color:var(--quiet)}
+    #giftgtm-review .terms .on-time {color:var(--ok);font-weight:500}
+    #giftgtm-review .actions {margin:0 var(--gap);padding:16px 0 12px;border-bottom:1px solid var(--hair)}
+    #giftgtm-review .actions button {
+      display:flex;align-items:center;justify-content:center;gap:8px;
+      border:1px solid var(--hair);border-radius:11px;padding:8px 16px;font-weight:600;flex:1 1 232px
+    }
+    #giftgtm-review .actions .buy {
+      background:var(--violet);color:var(--paper);border-color:transparent;flex-basis:135px
+    }
+    #giftgtm-review .buy:focus-visible {outline-color:var(--paper);outline-offset:-5px}
+    #giftgtm-review .actions button:disabled {opacity:.65;cursor:wait}
+    #giftgtm-review .action-note {font-size:12px;color:var(--quiet);margin-top:8px;text-align:center}
+    #giftgtm-review .feedback {
+      margin-top:12px;padding:14px 16px;border-radius:11px;background:var(--tint)
+    }
+    #giftgtm-review .feedback p {margin-top:4px}
+    #giftgtm-review .feedback textarea {
+      display:block;width:100%;margin-top:8px;font:inherit;color:var(--ink);background:var(--paper);
+      border:1px solid var(--hair);border-radius:8px;padding:8px 10px;resize:vertical
+    }
+    #giftgtm-review .expanders {padding:0 var(--gap) 3px}
+    #giftgtm-review details+details {border-top:1px solid var(--hair)}
+    #giftgtm-review summary {
+      display:flex;align-items:center;gap:9px;min-height:48px;list-style:none;
+      font-weight:560;font-size:14px;letter-spacing:-.2px
+    }
+    #giftgtm-review summary::-webkit-details-marker {display:none}
+    #giftgtm-review summary svg {color:var(--quiet)}
+    #giftgtm-review summary svg:last-child {width:17px;margin-left:auto}
+    #giftgtm-review details[open] summary svg:last-child {transform:rotate(180deg)}
+    #giftgtm-review summary small {font-weight:400;color:var(--quiet);font-size:12px;letter-spacing:0}
+    #giftgtm-review details p {color:var(--quiet);padding:0 6px 15px 27px;max-width:75ch}
+    #giftgtm-review .empty {padding:var(--gap)}
+    @media (hover:hover) {
+      #giftgtm-review :is(.person,summary):hover {color:var(--violet)}
+      #giftgtm-review .actions .buy:hover {filter:brightness(.93)}
+      #giftgtm-review .actions .search:hover {background:var(--tint)}
+    }
+    @container (min-width:880px) {
+      #giftgtm-review .feature {grid-template-columns:min(var(--picture,45%),410px) minmax(0,1fr)}
+      #giftgtm-review .feature>div:last-child {font-size:16px;max-width:60ch}
+      #giftgtm-review h3 {font-size:17px}
+    }
+    @container (max-width:640px) {
+      #giftgtm-review .monogram {display:none}
+      #giftgtm-review .person {text-align:center}
+      #giftgtm-review .feature {align-items:start;grid-template-columns:40% 1fr}
+      #giftgtm-review .people {grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+      #giftgtm-review .terms b {font-size:18px}
+    }
+    @container (max-width:540px) {
+      #giftgtm-review .mast {padding-block:14px}
+      #giftgtm-review .people {grid-template-columns:repeat(auto-fit,minmax(29%,1fr));gap:2px;padding:0 5px}
+      #giftgtm-review .person {padding:8px 3px}
+      #giftgtm-review .person b {font-size:13px;line-height:1.25}
+      #giftgtm-review .person small {font-size:11px;margin-top:5px}
+      #giftgtm-review .feature {grid-template-columns:1fr}
+      #giftgtm-review .photo[aria-expanded=false] {max-width:310px;margin:auto}
+      #giftgtm-review .date-art {aspect-ratio:auto;padding:16px}
+      #giftgtm-review h2 {margin-bottom:13px}
+      #giftgtm-review .terms {grid-template-columns:1fr 1fr;gap:14px 5px}
+      #giftgtm-review .terms section:last-child {
+        grid-column:1/-1;border:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:3px 8px
+      }
+      #giftgtm-review .terms section:last-child b {font-size:14px;letter-spacing:0}
+      #giftgtm-review .terms section:last-child small {flex-basis:100%}
+    }
+    @container (max-width:390px) {
+      #giftgtm-review .photo[aria-expanded=true] img {transform:scale(1.5)}
+      #giftgtm-review .person small {text-wrap:balance}
+      #giftgtm-review .terms .line {font-size:12px}
+      #giftgtm-review .terms svg {display:none}
+    }
+  </style>
+  <div class="mast">
+    <div class="brand line">
+      <svg viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M4.5 13.5v10a1.5 1.5 0 0 0 1.5 1.5h16a1.5 1.5 0 0 0 1.5-1.5v-10M14 9v16"/>
+        <rect x="2.5" y="9" width="23" height="4.5" rx="1.3"/>
+        <path d="M14 9C10-4 0 5 9 8.5L14 9C18-4 28 5 19 8.5L14 9"/>
+      </svg>
+      giftGTM <span class="demo">Demo</span>
+    </div>
+    <div class="summary"></div>
+  </div>
+  <div class="people" role="group" aria-label="Wybierz osobę"></div>
+  <div class="empty" hidden>W tym okresie nie ma okazji do wyświetlenia.</div>
+  <article aria-live="polite" aria-atomic="true" hidden>
+    <div class="feature">
+      <button class="photo" type="button" aria-expanded="false" aria-label="Powiększ ilustrację">
+        <img alt="">
+        <span>Ilustracja AI</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="zoom" d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></svg>
+      </button>
+      <div class="date-art" aria-hidden="true" hidden><b></b><span></span></div>
+      <div>
+        <div class="line when">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M4 20v-8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8M4 15q2 3 4 0t4 0 4 0 4 0M8 10V7m4 3V7m4 3V7M8 4V3m4 1V3m4 1V3"/></svg>
+          <span></span>
+        </div>
+        <h2></h2>
+        <h3></h3>
+        <p class="need"></p>
+        <p class="reason"></p>
+      </div>
+    </div>
+    <div class="terms">
+      <section>
+        <div class="line">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5H5a2 2 0 0 0 0 4h16v12H5a2 2 0 0 1-2-2V7m18 6h-5v4h5"/></svg>
+          Koszt z dostawą
+        </div>
+        <b class="cost"></b><small class="parts"></small>
+      </section>
+      <section>
+        <div class="line">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>
+          Limit
+        </div>
+        <b class="cap"></b><small class="remaining"></small>
+      </section>
+      <section>
+        <div class="line">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17H2V5h12v12H8m6 0h2m5 0h1v-5l-4-4h-4"/><circle cx="5.5" cy="17" r="2.5"/><circle cx="18.5" cy="17" r="2.5"/></svg>
+          Dostawa
+        </div>
+        <b class="eta"></b><small class="margin"></small>
+      </section>
+    </div>
+  </article>
+  <div class="actions" hidden>
+    <div class="line">
+      <button type="button" class="buy" aria-expanded="false" aria-controls="giftgtm-receipt" aria-describedby="giftgtm-hint" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm3 2V7a4 4 0 1 1 8 0v3"/></svg>
+        KUP <span>(demo)</span>
+      </button>
+      <button type="button" class="search" aria-describedby="giftgtm-hint" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
+        Szukaj nowego prezentu
+      </button>
+    </div>
+    <p id="giftgtm-hint" class="action-note"></p>
+    <div aria-live="polite">
+      <div id="giftgtm-receipt" class="feedback" hidden>
+        <strong>Symulacja zakupu</strong>
+        <p class="receipt-text"></p>
+        <p>Nie złożono zamówienia. Nie pobrano płatności ani nie zapisano zgody.</p>
+      </div>
+      <div class="feedback fallback" hidden>
+        <label for="giftgtm-command">Jeśli prośba nie pojawiła się w czacie, wklej tam poniższy tekst.</label>
+        <textarea id="giftgtm-command" rows="6" readonly></textarea>
+      </div>
+    </div>
+  </div>
+  <div class="expanders" hidden>
+    <details class="offer">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zm0 0 9 4 9-4m-9 4v10M7.5 5 16 9v4"/></svg>
+        Karta oferty <small></small>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <p></p>
+    </details>
+    <details class="relation">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-7 14-7 14 0m0-15a3.5 3.5 0 0 1 0 7m2 3q4 1 4 5"/></svg>
+        Relacja i budżet
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <p></p>
+    </details>
+  </div>
+  <script type="application/json" id="giftgtm-input"><!--giftgtm-data--></script>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('giftgtm-review')
+  const get = selector => root.querySelector(selector)
+  const show = (selector, text) => { get(selector).textContent = text }
+  const {cards, images, focus, date, birthdaysOnly, source} = JSON.parse(get('#giftgtm-input').textContent)
+  if (source === '--snapshot') show('.demo', 'Demo offline')
+  if (!cards.length) {
+    get('.people').hidden = true
+    get('.empty').hidden = false
+    return
+  }
+  const money = n => n.toLocaleString('pl-PL', {useGrouping:true}) + ' zł'
+  const calendar = (value, month = 'long', year = undefined) =>
+    new Date(value).toLocaleDateString('pl-PL', {day:'numeric', month, year, timeZone:'UTC'})
+  const days = count => count === 1 ? '1 dzień' : count + ' dni'
+  const total = field => money(cards.reduce((sum, card) => sum + (card[field] || 0), 0))
+  const count = cards.filter(c => c.product).length
+  const offers = count === 1 ? 'propozycja' : count >= 2 && count <= 4 ? 'propozycje' : 'propozycji'
+  const amount = document.createElement('b')
+  amount.textContent = total('total')
+  get('.summary').append(count + ' ' + offers + ' za ', amount, ' z dostawą')
+
+  const buy = get('.buy')
+  const search = get('.search')
+  const receipt = get('#giftgtm-receipt')
+  const fallback = get('.fallback')
+  const command = get('#giftgtm-command')
+  let current
+  command.addEventListener('focus', () => command.select())
+
+  function showReceipt(open) {
+    receipt.hidden = !open
+    buy.setAttribute('aria-expanded', String(open))
+  }
+  buy.addEventListener('click', () => {
+    if (!current?.product) return
+    fallback.hidden = true
+    show('.receipt-text', current.name + ' · ' + current.product.name + ' (' + current.product.sku +
+      '). Razem z dostawą ' + money(current.total) + '. Przewidywana dostawa ' +
+      calendar(current.eta, 'long', 'numeric') + ' r.')
+    showReceipt(receipt.hidden)
+  })
+
+  // Only validated identifiers, dates and amounts enter a chat request. Never send note text.
+  function searchPrompt(card) {
+    const skip = card.product ? [...card.excluded, card.product.sku] : card.excluded
+    return 'giftGTM, test na ' + date + ' zgodnie z README. ' +
+      (source === '--snapshot' ? 'Użyj tylko kopii offline (--snapshot). ' :
+        'Użyj wyłącznie lokalnego Braina „giftGTM Demo”. ') +
+      'Szukaj nowego prezentu w products.json tylko dla ' + card.id + ' (' + card.occasion +
+      ' ' + card.date + '). Limit z dostawą ' + card.limit + ' zł. Dostawa najpóźniej ' + card.date + '. ' +
+      (skip.length ? 'Pomiń ' + skip.join(', ') + ' i zachowaj te kody w excluded dla tej osoby. ' : '') +
+      'Sprawdź ponownie warunki i notatkę. Przy braku trafnej opcji pokaż „brak dopasowania”. ' +
+      'Pokaż planszę (' + (birthdaysOnly ? 'tylko urodziny' : 'wszystkie okazje') + ') z wybraną osobą ' +
+      card.id + '. Pozostałe propozycje pozostaw bez zmian. Bez zakupów, zapisu zgód i wysyłki.'
+  }
+  search.addEventListener('click', async () => {
+    if (search.disabled || !current?.canSearch) return
+    const card = current
+    const prompt = searchPrompt(card)
+    showReceipt(false)
+    // The host can acknowledge a request without actually presenting the chat dialog.
+    command.value = prompt
+    fallback.hidden = false
+    if (typeof window.openai?.sendFollowUpMessage !== 'function') {
+      command.focus()
+      return
+    }
+    search.disabled = true
+    try {
+      await window.openai.sendFollowUpMessage({prompt, title:'Szukaj nowego prezentu dla ' + card.id})
+    } catch {
+      if (current === card && !fallback.hidden) command.focus()
+    } finally {
+      search.disabled = false
+    }
+  })
+
+  const photo = get('.photo')
+  function zoom(expanded) {
+    photo.setAttribute('aria-expanded', String(expanded))
+    photo.setAttribute('aria-label', expanded ? 'Pomniejsz ilustrację' : 'Powiększ ilustrację')
+    get('.zoom').setAttribute('d', expanded ? 'M20 10h-6V4m0 6 7-7M4 14h6v6m0-6-7 7' :
+      'M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7')
+  }
+  photo.addEventListener('click', () => zoom(photo.getAttribute('aria-expanded') !== 'true'))
+  const selection = cards.map(card => {
+    const person = document.createElement('button')
+    person.type = 'button'
+    person.className = 'person'
+    const initials = document.createElement('span')
+    initials.className = 'monogram'
+    initials.setAttribute('aria-hidden', 'true')
+    initials.textContent = card.name.split(' ').map(word => word[0]).join('').slice(0, 2)
+    const label = document.createElement('span')
+    const name = document.createElement('b')
+    name.textContent = card.name
+    const info = document.createElement('small')
+    info.textContent = calendar(card.date, 'short') + ' · ' + (card.product ? money(card.total) : 'bez oferty')
+    label.append(name, info)
+    person.append(initials, label)
+    person.addEventListener('click', () => {
+      select(card)
+      window.openai?.setWidgetState?.({modelContent:null, privateContent:{date, person:card.id}})?.catch(() => {})
+    })
+    get('.people').append(person)
+    return person
+  })
+
+  function select(card) {
+    selection.forEach((button, i) => button.setAttribute('aria-pressed', String(cards[i] === card)))
+    const p = card.product
+    current = card
+    showReceipt(false)
+    show('.receipt-text', '')
+    fallback.hidden = true
+    command.value = ''
+    buy.hidden = !p
+    search.hidden = !card.canSearch
+    get('.actions').hidden = !p && !card.canSearch
+    show('.action-note', [p && 'KUP to tylko symulacja.', card.canSearch &&
+      'Wyszukiwanie otwiera prośbę do Codexa.'].filter(Boolean).join(' '))
+    const src = images[p?.sku]
+    zoom(false)
+    photo.hidden = !src
+    get('.date-art').hidden = !!src
+    if (src) {
+      get('.photo img').src = 'data:image/jpeg;base64,' + src
+      get('.photo img').alt = p.name + ' (ilustracja AI)'
+    } else {
+      get('.photo img').removeAttribute('src')
+      get('.photo img').alt = ''
+      const [day, month] = calendar(card.date).split(' ')
+      show('.date-art b', day)
+      show('.date-art span', month)
+    }
+    const occasion = card.occasion === 'urodziny' ? 'Urodziny' : 'Święta'
+    const when = card.days === 0 ? 'dzisiaj' : card.days === 1 ? 'jutro' : 'za ' + days(card.days)
+    show('.when span', occasion + ' ' + calendar(card.date, 'long', 'numeric') + ' · ' + when)
+    show('h2', p ? p.name : card.status)
+    show('h3', p ? 'Dlaczego ten prezent?' : 'Dlaczego bez prezentu?')
+    show('.need', card.need)
+    show('.reason', card.reason)
+    show('.cost', p ? money(card.total) : '—')
+    show('.parts', p ? money(p.price_pln) + ' + ' + money(p.delivery_pln) : 'Bez wydatku')
+    show('.cap', money(card.limit))
+    show('.remaining', 'Zostaje ' + money(card.limit - (card.total || 0)))
+    show('.eta', p ? calendar(card.eta) : '—')
+    const margin = p ? card.days - p.delivery_days : 0
+    show('.margin', !p ? '' : margin ? days(margin) + ' zapasu' : 'W dniu okazji')
+    get('.margin').classList.toggle('on-time', margin > 0)
+    get('.offer').hidden = !p
+    get('.offer').open = false
+    show('.offer small', p?.sku || '')
+    show('.offer p', p ? p.description + ' Dostawa w ' + days(p.delivery_days) + '.' : '')
+    show('.relation p', card.relationship + ' Przychód za 12 miesięcy wynosi ' + money(card.revenue) +
+      ', co daje limit ' + money(card.limit) + ' z dostawą. Źródłem jest ' +
+      (source === '--snapshot' ? 'notatka offline z ' : 'notatka w giftGTM Demo z ') +
+      calendar(card.noteDate, 'long', 'numeric') + ' r. Łączny budżet dla wszystkich osób to ' + total('limit') + '.')
+    get('article').hidden = get('.expanders').hidden = false
+  }
+
+  function restore(state) {
+    const saved = state?.privateContent
+    const savedCard = saved?.date === date && cards.find(c => c.id === saved.person)
+    const card = savedCard || cards.find(c => c.id === focus) || cards.find(c => c.product) || cards[0]
+    if (selection[cards.indexOf(card)].getAttribute('aria-pressed') !== 'true') select(card)
+  }
+  restore(window.openai?.widgetState)
+  window.addEventListener('openai:set_globals', event => {
+    const globals = event.detail?.globals
+    if (globals && 'widgetState' in globals) restore(globals.widgetState)
+  })
+  if (globalThis.Tweak) {
+    const settings = {width:45, corners:15}
+    const panel = new Tweak({container:root, onChange:() => {
+      root.style.setProperty('--picture', settings.width + '%')
+      root.style.setProperty('--corners', settings.corners + 'px')
+    }})
+    panel.addSlider(settings, 'width', {label:'Udział zdjęcia', min:34, max:52, unit:'%'})
+    panel.addSlider(settings, 'corners', {label:'Zaokrąglenie obrazu', min:0, max:28, unit:'px'})
+  }
+})()
+</script>

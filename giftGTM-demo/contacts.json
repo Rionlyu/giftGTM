@@ -1,0 +1,222 @@
+{
+  "dataset": "giftgtm-fiction-v1",
+  "mode": "demo_only",
+  "as_of": "2026-12-19",
+  "timezone": "Europe/Warsaw",
+  "policy": {
+    "lookahead_days": 14,
+    "holiday_mm_dd": "12-24",
+    "holiday_min_revenue_pln": 5000,
+    "birthday_priority_within_days": 14,
+    "tiers": [
+      {
+        "min_revenue_12m_pln": 0,
+        "max_total_pln": 0
+      },
+      {
+        "min_revenue_12m_pln": 1000,
+        "max_total_pln": 100
+      },
+      {
+        "min_revenue_12m_pln": 5000,
+        "max_total_pln": 500
+      }
+    ],
+    "include_delivery": true,
+    "human_approval_required": true,
+    "real_orders_enabled": false
+  },
+  "contacts": [
+    {
+      "id": "C01",
+      "name": "Maks Wilczyński",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "01-02",
+        "company": "Demo Latarnia Labs",
+        "role": "Co-founder",
+        "revenue_12m_pln": 24000,
+        "relationship": "Active partner for two years. Presented a joint prototype at three events.",
+        "gifts_allowed": true,
+        "interests": [
+          "hackathons",
+          "live product demos",
+          "public speaking"
+        ],
+        "note_on": "2026-12-16",
+        "note": "The last pitch lasted three minutes. The laptop was across the stage and a teammate had to advance each slide. Wants to see the time remaining without checking a phone."
+      }
+    },
+    {
+      "id": "C02",
+      "name": "Kuba Orłowski",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "12-29",
+        "company": "Splot Fala34",
+        "role": "Operations lead",
+        "revenue_12m_pln": 1000,
+        "relationship": "Active pilot. Coordinates monthly feedback calls.",
+        "gifts_allowed": true,
+        "interests": [
+          "ceramics"
+        ],
+        "note_on": "2026-12-19",
+        "note": "Takes a pottery class on Saturdays. No preferred tools or materials have been mentioned."
+      }
+    },
+    {
+      "id": "C03",
+      "name": "Adrian Rudzki",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "12-31",
+        "company": "Moduł Niebieski",
+        "role": "Technical lead",
+        "revenue_12m_pln": 12000,
+        "relationship": "Active integration partner. Recently led a technical workshop.",
+        "gifts_allowed": true,
+        "interests": [
+          "backend engineering",
+          "technical writing",
+          "system design"
+        ],
+        "note_on": "2026-12-11",
+        "note": "Sketches how queues and retries work before writing technical articles. Loose pages get lost, and changing one arrow means redrawing the whole diagram. Prefers a reusable desk surface that works without an app."
+      }
+    },
+    {
+      "id": "C04",
+      "name": "Ola Brzozowska",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "03-13",
+        "company": "Poranek Granatowy",
+        "role": "Managing director",
+        "revenue_12m_pln": 18000,
+        "relationship": "Active annual contract. Introduced two potential partners.",
+        "gifts_allowed": true,
+        "interests": [
+          "specialty coffee",
+          "train travel"
+        ],
+        "note_on": "2026-12-08",
+        "note": "Travels with a pour-over brewer and whole beans. Her hand grinder broke. Hotel rooms rarely have space for electric gear. Brews one cup at a time."
+      }
+    },
+    {
+      "id": "C05",
+      "name": "Igor Lisowski",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "04-09",
+        "company": "Pracownia Ruchu 17",
+        "role": "Head of sales",
+        "revenue_12m_pln": 5000,
+        "relationship": "Active account. Recently expanded the contract to a second office.",
+        "gifts_allowed": true,
+        "interests": [
+          "strength training",
+          "commuting"
+        ],
+        "note_on": "2026-12-14",
+        "note": "Heads straight to the office after morning training. A wet towel leaked onto a 14-inch laptop. Would like to carry both in one bag and keep the shoes separate."
+      }
+    },
+    {
+      "id": "C06",
+      "name": "Jan Nowicki",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "03-08",
+        "company": "Linia Północna 45",
+        "role": "Project manager",
+        "revenue_12m_pln": 2000,
+        "relationship": "Active account. Took over weekly project reviews in September.",
+        "gifts_allowed": true,
+        "interests": [
+          "running",
+          "night routes"
+        ],
+        "note_on": "2026-11-28",
+        "note": "Runs along unlit paths after work. Wants drivers to see him from behind. Has a headlamp already. A clip for a running vest would be easier than another strap."
+      }
+    },
+    {
+      "id": "C07",
+      "name": "Ada Zawadzka",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "06-11",
+        "company": "Pole Gry 81",
+        "role": "Designer",
+        "revenue_12m_pln": 1700,
+        "relationship": "Active account. Gives detailed feedback on product prototypes.",
+        "gifts_allowed": true,
+        "interests": [
+          "chess",
+          "train travel"
+        ],
+        "note_on": "2026-12-03",
+        "note": "Plays chess with a friend on the train. The onboard table is narrow and a sudden stop scattered the pieces. Avoids screens during the ride."
+      }
+    },
+    {
+      "id": "C08",
+      "name": "Piotr Dębski",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "07-05",
+        "company": "Trakt Szutrowy",
+        "role": "Service manager",
+        "revenue_12m_pln": 4999,
+        "relationship": "Active account. Recently renewed for six more months.",
+        "gifts_allowed": true,
+        "interests": [
+          "gravel cycling",
+          "bike maintenance"
+        ],
+        "note_on": "2026-11-18",
+        "note": "Carries a spare tube and tyre levers but had to borrow a pump twice. Uses Presta valves. The saddle pouch fits tools up to 17 cm long."
+      }
+    },
+    {
+      "id": "C09",
+      "name": "Zofia Malinowska",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "08-18",
+        "company": "Akcent Na Papierze",
+        "role": "Art director",
+        "revenue_12m_pln": 3600,
+        "relationship": "Active account. Co-designed materials for the autumn launch.",
+        "gifts_allowed": true,
+        "interests": [
+          "urban sketching",
+          "watercolours"
+        ],
+        "note_on": "2026-12-02",
+        "note": "Paints outside on weekends. Thin paper buckles under wet washes. Wants a small book that lies flat and preserves each finished painting."
+      }
+    },
+    {
+      "id": "C10",
+      "name": "Ewa Morawska",
+      "identity": "fictional",
+      "simulation": {
+        "birthday_mm_dd": "10-27",
+        "company": "Kadr Żurawia",
+        "role": "Partnerships lead",
+        "revenue_12m_pln": 9000,
+        "relationship": "Active account. Hosted two joint events this year.",
+        "gifts_allowed": true,
+        "interests": [
+          "bird photography",
+          "hiking"
+        ],
+        "note_on": "2026-11-25",
+        "note": "Walks several kilometres with a camera and long lens weighing 2.4 kg together. Needs quick support on narrow paths. Lens collar has a 1/4-inch thread. Already has a phone clamp."
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "memories": [
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Maks Wilczyński"
+      ],
+      "companies": [
+        "Demo Latarnia Labs"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c01"
+      ],
+      "sources": [
+        "file:contacts.json#C01"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C01] Maks Wilczyński. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Demo Latarnia Labs. Role: Co-founder. Active partner for two years. Presented a joint prototype at three events. Test birthday (MM-DD): 01-02. Simulated account revenue for 12 months to 2026-12-19: PLN 24000. Gifts in simulation: allowed. Demo interests: hackathons, live product demos, public speaking. Fictional note dated 2026-12-16: The last pitch lasted three minutes. The laptop was across the stage and a teammate had to advance each slide. Wants to see the time remaining without checking a phone."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Kuba Orłowski"
+      ],
+      "companies": [
+        "Splot Fala34"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c02"
+      ],
+      "sources": [
+        "file:contacts.json#C02"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C02] Kuba Orłowski. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Splot Fala34. Role: Operations lead. Active pilot. Coordinates monthly feedback calls. Test birthday (MM-DD): 12-29. Simulated account revenue for 12 months to 2026-12-19: PLN 1000. Gifts in simulation: allowed. Demo interests: ceramics. Fictional note dated 2026-12-19: Takes a pottery class on Saturdays. No preferred tools or materials have been mentioned."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Adrian Rudzki"
+      ],
+      "companies": [
+        "Moduł Niebieski"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c03"
+      ],
+      "sources": [
+        "file:contacts.json#C03"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C03] Adrian Rudzki. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Moduł Niebieski. Role: Technical lead. Active integration partner. Recently led a technical workshop. Test birthday (MM-DD): 12-31. Simulated account revenue for 12 months to 2026-12-19: PLN 12000. Gifts in simulation: allowed. Demo interests: backend engineering, technical writing, system design. Fictional note dated 2026-12-11: Sketches how queues and retries work before writing technical articles. Loose pages get lost, and changing one arrow means redrawing the whole diagram. Prefers a reusable desk surface that works without an app."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Ola Brzozowska"
+      ],
+      "companies": [
+        "Poranek Granatowy"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c04"
+      ],
+      "sources": [
+        "file:contacts.json#C04"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C04] Ola Brzozowska. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Poranek Granatowy. Role: Managing director. Active annual contract. Introduced two potential partners. Test birthday (MM-DD): 03-13. Simulated account revenue for 12 months to 2026-12-19: PLN 18000. Gifts in simulation: allowed. Demo interests: specialty coffee, train travel. Fictional note dated 2026-12-08: Travels with a pour-over brewer and whole beans. Her hand grinder broke. Hotel rooms rarely have space for electric gear. Brews one cup at a time."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Igor Lisowski"
+      ],
+      "companies": [
+        "Pracownia Ruchu 17"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c05"
+      ],
+      "sources": [
+        "file:contacts.json#C05"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C05] Igor Lisowski. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Pracownia Ruchu 17. Role: Head of sales. Active account. Recently expanded the contract to a second office. Test birthday (MM-DD): 04-09. Simulated account revenue for 12 months to 2026-12-19: PLN 5000. Gifts in simulation: allowed. Demo interests: strength training, commuting. Fictional note dated 2026-12-14: Heads straight to the office after morning training. A wet towel leaked onto a 14-inch laptop. Would like to carry both in one bag and keep the shoes separate."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Jan Nowicki"
+      ],
+      "companies": [
+        "Linia Północna 45"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c06"
+      ],
+      "sources": [
+        "file:contacts.json#C06"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C06] Jan Nowicki. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Linia Północna 45. Role: Project manager. Active account. Took over weekly project reviews in September. Test birthday (MM-DD): 03-08. Simulated account revenue for 12 months to 2026-12-19: PLN 2000. Gifts in simulation: allowed. Demo interests: running, night routes. Fictional note dated 2026-11-28: Runs along unlit paths after work. Wants drivers to see him from behind. Has a headlamp already. A clip for a running vest would be easier than another strap."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Ada Zawadzka"
+      ],
+      "companies": [
+        "Pole Gry 81"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c07"
+      ],
+      "sources": [
+        "file:contacts.json#C07"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C07] Ada Zawadzka. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Pole Gry 81. Role: Designer. Active account. Gives detailed feedback on product prototypes. Test birthday (MM-DD): 06-11. Simulated account revenue for 12 months to 2026-12-19: PLN 1700. Gifts in simulation: allowed. Demo interests: chess, train travel. Fictional note dated 2026-12-03: Plays chess with a friend on the train. The onboard table is narrow and a sudden stop scattered the pieces. Avoids screens during the ride."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Piotr Dębski"
+      ],
+      "companies": [
+        "Trakt Szutrowy"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c08"
+      ],
+      "sources": [
+        "file:contacts.json#C08"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C08] Piotr Dębski. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Trakt Szutrowy. Role: Service manager. Active account. Recently renewed for six more months. Test birthday (MM-DD): 07-05. Simulated account revenue for 12 months to 2026-12-19: PLN 4999. Gifts in simulation: allowed. Demo interests: gravel cycling, bike maintenance. Fictional note dated 2026-11-18: Carries a spare tube and tyre levers but had to borrow a pump twice. Uses Presta valves. The saddle pouch fits tools up to 17 cm long."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Zofia Malinowska"
+      ],
+      "companies": [
+        "Akcent Na Papierze"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c09"
+      ],
+      "sources": [
+        "file:contacts.json#C09"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C09] Zofia Malinowska. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Akcent Na Papierze. Role: Art director. Active account. Co-designed materials for the autumn launch. Test birthday (MM-DD): 08-18. Simulated account revenue for 12 months to 2026-12-19: PLN 3600. Gifts in simulation: allowed. Demo interests: urban sketching, watercolours. Fictional note dated 2026-12-02: Paints outside on weekends. Thin paper buckles under wet washes. Wants a small book that lies flat and preserves each finished painting."
+    },
+    {
+      "context": "icp",
+      "kind": "note",
+      "people": [
+        "Ewa Morawska"
+      ],
+      "companies": [
+        "Kadr Żurawia"
+      ],
+      "tags": [
+        "demo",
+        "synthetic",
+        "giftgtm-fiction-v1",
+        "giftgtm-fiction-v1-c10"
+      ],
+      "sources": [
+        "file:contacts.json#C10"
+      ],
+      "content": "[DEMO ONLY giftgtm-fiction-v1 C10] Ewa Morawska. Fictional identity. SIMULATION ONLY. No verified customer status or real orders. Fictional account: Kadr Żurawia. Role: Partnerships lead. Active account. Hosted two joint events this year. Test birthday (MM-DD): 10-27. Simulated account revenue for 12 months to 2026-12-19: PLN 9000. Gifts in simulation: allowed. Demo interests: bird photography, hiking. Fictional note dated 2026-11-25: Walks several kilometres with a camera and long lens weighing 2.4 kg together. Needs quick support on narrow paths. Lens collar has a 1/4-inch thread. Already has a phone clamp."
+    }
+  ]
+}

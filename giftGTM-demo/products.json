@@ -1,0 +1,107 @@
+{
+  "dataset": "giftgtm-fiction-v1",
+  "mode": "demo_only",
+  "currency": "PLN",
+  "products": [
+    {
+      "sku": "PG-482",
+      "name": "Kieszonkowe szachy magnetyczne",
+      "description": "Składana plansza 16 × 16 cm. Magnesy utrzymują figury na polach podczas jazdy. Po złożeniu każda bierka ma osobną przegródkę.",
+      "price_pln": 79,
+      "delivery_pln": 12,
+      "delivery_days": 2,
+      "available": true,
+      "offer": "oferty/PG-482.md"
+    },
+    {
+      "sku": "PG-136",
+      "name": "Torba sportowa z suchą przegrodą na laptop",
+      "description": "Pojemność 32 l. Miękka kieszeń na komputer do 15 cali, szczelna przegroda na mokre rzeczy i wentylowana komora na buty. Pasek na ramię.",
+      "price_pln": 349,
+      "delivery_pln": 15,
+      "delivery_days": 3,
+      "available": true,
+      "offer": "oferty/PG-136.md"
+    },
+    {
+      "sku": "PG-725",
+      "name": "Pilot do prezentacji z wibracyjnym minutnikiem",
+      "description": "Zmiana slajdów z odległości do 20 m, ekran z pozostałym czasem i dyskretna wibracja przed końcem wystąpienia. Odbiornik USB-C, etui, tryb bez instalacji aplikacji.",
+      "price_pln": 279,
+      "delivery_pln": 14,
+      "delivery_days": 2,
+      "available": true,
+      "offer": "oferty/PG-725.md"
+    },
+    {
+      "sku": "PG-391",
+      "name": "Miniaturowa pompka do roweru gravelowego",
+      "description": "Aluminiowy korpus o długości 15,8 cm, masa 92 g. Głowica do wentyli Presta i Schrader. Elastyczny wężyk ułatwia pompowanie w terenie.",
+      "price_pln": 82,
+      "delivery_pln": 14,
+      "delivery_days": 2,
+      "available": true,
+      "offer": "oferty/PG-391.md"
+    },
+    {
+      "sku": "PG-854",
+      "name": "Szklana tablica biurkowa do szkicowania",
+      "description": "Suche ścieranie, format 42 × 24 cm, antypoślizgowe nóżki i jasna powierzchnia do fotografowania szkiców. W zestawie trzy cienkie markery i mały czyścik do poprawek.",
+      "price_pln": 169,
+      "delivery_pln": 19,
+      "delivery_days": 3,
+      "available": true,
+      "offer": "oferty/PG-854.md"
+    },
+    {
+      "sku": "PG-260",
+      "name": "Lampka ostrzegawcza na klips USB-C",
+      "description": "Czerwone światło ciągłe lub pulsujące widoczne pod kątem 180°. Klips do kamizelki, paska albo plecaka. Waga 28 g, odporność na deszcz.",
+      "price_pln": 67,
+      "delivery_pln": 12,
+      "delivery_days": 2,
+      "available": true,
+      "offer": "oferty/PG-260.md"
+    },
+    {
+      "sku": "PG-907",
+      "name": "Monopod z włókna węglowego",
+      "description": "Udźwig do 5 kg, masa 420 g, szybkie blokady i śruba 1/4 oraz 3/8 cala. Jedna gumowa stopka zajmuje mało miejsca. Po złożeniu mierzy 42 cm.",
+      "price_pln": 399,
+      "delivery_pln": 15,
+      "delivery_days": 3,
+      "available": true,
+      "offer": "oferty/PG-907.md"
+    },
+    {
+      "sku": "PG-543",
+      "name": "Magnetyczny uchwyt na smartfon z obrotową głowicą",
+      "description": "Gumowana podstawa mocuje się do płaskiej stalowej powierzchni. Regulowany zacisk do telefonów o szerokości 60–92 mm. Ustawienie kadru w pionie lub w poziomie bez rozkładania nóg.",
+      "price_pln": 79,
+      "delivery_pln": 15,
+      "delivery_days": 2,
+      "available": true,
+      "offer": "oferty/PG-543.md"
+    },
+    {
+      "sku": "PG-618",
+      "name": "Szkicownik akwarelowy w twardej oprawie",
+      "description": "Format A5, papier bawełniany 300 g/m² o drobnym ziarnie, 24 arkusze. Szyty grzbiet pozwala rozłożyć szkicownik na płasko. Gumka chroni kartki w plecaku.",
+      "price_pln": 74,
+      "delivery_pln": 13,
+      "delivery_days": 3,
+      "available": true,
+      "offer": "oferty/PG-618.md"
+    },
+    {
+      "sku": "PG-312",
+      "name": "Podróżny młynek żarnowy do kawy",
+      "description": "Ręczny napęd, stalowe żarna, pojemność 25 g i regulacja grubości pod metody przelewowe. Zdejmowana korbka i woreczek transportowy. Nie wymaga prądu.",
+      "price_pln": 449,
+      "delivery_pln": 15,
+      "delivery_days": 3,
+      "available": true,
+      "offer": "oferty/PG-312.md"
+    }
+  ]
+}

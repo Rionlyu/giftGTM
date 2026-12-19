@@ -1,0 +1,25 @@
+# giftGTM
+
+Codex dobiera prezenty na podstawie notatek o relacjach i lokalnego katalogu. Na jednej planszy można sprawdzić, skąd wzięła się propozycja, ile kosztuje z dostawą i czy dotrze przed urodzinami.
+
+Wersja demonstracyjna obejmuje 10 fikcyjnych osób i 10 przykładowych ofert. Nie wymaga konta w sklepie ani kluczy API. **Zakupy i płatności są wyłączone.**
+
+## Przykładowy prompt do Codexa
+
+Otwórz repozytorium w Codexie z dostępnym Node.js. Pierwszą próbę możesz uruchomić bez instalacji zależności i bez GTM Braina. Wklej cały akapit.
+
+> Uruchom test giftGTM offline na 19 grudnia 2026 r. zgodnie z giftGTM-demo/README.md. Sprawdź, kto w ciągu 14 dni ma urodziny. Przeanalizuj nasze relacje i określ budżet dla każdej osoby. Dobierz po jednym prezencie z katalogu, uwzględniając dostawę i termin. Jeśli brakuje trafnej oferty, napisz „brak dopasowania”. Pokaż interaktywną planszę w czacie z ilustracjami, uzasadnieniem, sumą i przyciskami „KUP (demo)” oraz „Szukaj nowego prezentu”. Podaj linki do ofert. Niczego nie kupuj ani nie wysyłaj.
+
+## Jak korzystać z planszy
+
+- **Nazwisko** zmienia kartę. Kliknij ilustrację, żeby ją powiększyć. Pod przyciskami znajdziesz szczegóły oferty i relacji.
+- **KUP (demo)** pokazuje symulację dla wybranej osoby. Nie składa zamówienia, nie zapisuje zgody ani nie obciąża konta.
+- **Szukaj nowego prezentu** otwiera prośbę do Codexa o inną propozycję. Dotychczasowy produkt zostaje wykluczony dla tej osoby. Jeśli aplikacja nie obsługuje akcji z planszy, skopiuj wyświetlony tekst do czatu.
+
+## Próba z GTM Brainem
+
+Najpierw wykonaj [import fikcyjnych kontaktów do oddzielnego Braina](giftGTM-demo/README.md#import-do-gtm-braina). Następnie wklej poniższy prompt.
+
+> Uruchom test giftGTM na 19 grudnia 2026 r. zgodnie z giftGTM-demo/README.md. Użyj wyłącznie lokalnego Braina „giftGTM Demo” i zestawu giftgtm-fiction-v1. Pokaż urodziny w ciągu 14 dni na interaktywnej planszy. Uzasadnij wybory na podstawie notatek, pokaż limity i koszt z dostawą, dodaj linki do ofert. Bez zakupów.
+
+[Instrukcja testu i reguły budżetu](giftGTM-demo/README.md) · [Katalog produktów](giftGTM-demo/products.json) · [Plan MVP](prezenty-mvp.md)
