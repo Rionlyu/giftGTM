@@ -41,6 +41,7 @@ Skrypt ponownie weryfikuje warunki oferty i uzupełnia [szablon](board.html). Za
 ### Akcje na karcie i w czacie
 
 - **KUP (demo)** pokazuje lokalne podsumowanie ceny i dostawy, które można zamknąć tym samym przyciskiem. Gdy nie ma oferty, przycisk znika. W tej próbie również wiadomość „KUP dla C03” oznacza wyłącznie symulację.
+- **Przygotuj zaproszenia urodzinowe** przekazuje do czatu identyfikatory dopasowanych osób, zatwierdzone SKU i sumę z dostawą. Kliknięcie przygotowuje podgląd. Dopiero na osobne polecenie wysłania do wskazanych odbiorców przejdź do [instrukcji demo odbioru](delivery/README.md). Zwykła próba nadal kończy się na planszy.
 - **Szukaj nowego prezentu** przygotowuje prośbę do Codexa. Jeśli klient nie obsługuje tej funkcji, plansza pokazuje tekst do ręcznego wklejenia. Możesz też napisać „Szukaj nowego prezentu dla C03, pomiń ostatnią propozycję”.
 - Po takiej prośbie zachowaj źródło, datę i zakres próby. Dodaj pominięte kody do `excluded`, sprawdź ponownie warunki i zmień tylko ocenę wskazanej osoby. Jeśli nie ma trafnej alternatywy, zwróć `sku: null` i uzasadnienie. Wygeneruj nową planszę z przeliczoną sumą i ustaw `focus` na tę osobę. Przy zakazie lub braku kolejnych dozwolonych ofert wyszukiwanie znika.
 

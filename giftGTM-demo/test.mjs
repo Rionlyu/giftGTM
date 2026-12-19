@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict'
 import {execFileSync} from 'node:child_process'
 import {readFileSync} from 'node:fs'
+import {Script} from 'node:vm'
 
 const cwd = new URL('.', import.meta.url)
 const run = (args, input) => execFileSync(process.execPath, args, {
@@ -23,6 +24,7 @@ const reviews = birthdays.map(r => ({
 }))
 const render = (rows, source = '--snapshot', data = notes) => {
   const html = run(['board.mjs', date, source], {reviews:rows, notes:source === '--brain' ? data : undefined})
+  new Script(html.match(/<script>([\s\S]+?)<\/script>/)[1])
   const json = html.match(/id="giftgtm-input">([\s\S]+?)<\/script>/)[1]
   return JSON.parse(json).cards
 }

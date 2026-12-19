@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twój prezent · giftGTM</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--ink:#221a36;--muted:#675f77;--line:#e4dfec;--violet:#5d35d1;--lilac:#f2effe}
+body{margin:0;background:#f7f6fb;color:var(--ink);font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main,footer{max-width:970px;width:92%;margin:auto}
+header,.brand,.row,form,nav,.point{display:flex;align-items:center;gap:12px}
+header{height:92px;justify-content:space-between}
+.brand{font-size:1.35rem;font-weight:760;letter-spacing:-.05em;gap:9px}
+svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.brand svg,.hero-icon{background:var(--violet);color:#fff;border-radius:12px;width:38px;height:38px;padding:7px}
+.pill{background:#eae5fc;color:#5532af;font-weight:650;font-size:.86rem;border-radius:20px;padding:5px 13px}
+main{box-shadow:0 12px 45px #2611510b;display:grid;grid-template-columns:38% 1fr;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:white}
+aside{background:#ede9fe;display:flex;flex-direction:column;justify-content:center;padding:32px}
+aside img{width:100%;border-radius:18px;aspect-ratio:1;object-fit:cover;margin-bottom:26px}
+.hero-icon{width:92px;height:92px;padding:21px;border-radius:29px;margin:0 0 32px}
+.label{font-size:.8rem;letter-spacing:.11em;font-weight:700;color:#5a3cac;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3.3vw,2.1rem);letter-spacing:-.04em;line-height:1.12;margin-bottom:12px}
+h2{font-size:1.45rem;letter-spacing:-.025em;line-height:1.22;margin-top:8px;text-wrap:balance}
+p,small,footer{color:var(--muted)}
+section{padding:38px 36px;min-width:0;align-self:center}
+nav{margin:20px 0 12px;gap:5px}
+button,input{font:inherit;border:1px solid var(--line);padding:11px 16px;border-radius:12px;background:white;color:var(--ink);min-height:46px}
+input{width:100%;min-width:0;flex:1}
+button{font-weight:620;cursor:pointer}
+button:hover{background:#f8f6ff;border-color:#ab99eb}
+button:disabled{opacity:.5;cursor:progress}
+button:focus-visible,input:focus-visible{outline:3px solid #ad9df6;outline-offset:2px}
+.primary{color:white;background:var(--violet);border-color:transparent}
+.primary:hover{background:#4825b2}
+nav button{background:#f6f5f8;border:none;padding:9px 16px}
+nav button[aria-pressed=true]{color:var(--violet);background:var(--lilac)}
+form{margin:19px 0 12px;gap:8px}
+#results{max-height:254px;overflow:auto;overscroll-behavior:contain}
+.point{display:flex;text-align:left;width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff}
+.point svg{color:var(--violet);width:22px}
+.point strong,.point small{display:block}
+small{font-size:.89rem;font-weight:400}
+.point[aria-pressed=true],#finalPoint .point{background:var(--lilac);border-color:#8362de}
+.point[aria-pressed=true]:after{content:"✓";margin-left:auto;color:var(--violet)}
+#confirm,#resume{width:100%;margin-top:12px}
+#status{margin-top:16px}
+#status p{padding:8px 0;font-size:.93rem;border-top:1px solid var(--line)}
+#notice,#error{font-size:.92rem;margin:10px 0}
+#error{color:#ab3026}
+.link{display:block;border:0;text-decoration:underline;text-underline-offset:3px;margin:7px auto 0;color:var(--muted);font-size:.9rem;font-weight:500;min-height:42px}
+#refuse{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
+#refuse .row{margin-top:12px}
+#refuse button{flex:1}
+iframe{width:100%;height:440px;border:1px solid var(--line);border-radius:12px}
+footer{padding:22px 10px 38px;text-align:center;font-size:.88rem}
+#valid{display:block;margin-top:19px}
+@media(max-width:740px){
+ header{height:72px}main{display:block;border-radius:20px}aside{padding:20px;align-items:center;flex-direction:row;justify-content:flex-start;gap:16px}
+ .hero-icon,aside img{width:26%;height:auto;margin:0;border-radius:12px}
+ h2{font-size:1.12rem}section{padding:24px 18px 18px}form button{padding:10px 13px}
+ .label{font-size:.74rem}#valid{font-size:.8rem;margin-top:9px}
+}
+</style>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true"><symbol id="gift" viewBox="0 0 24 24"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8C1 8 6-3 12 8C18-3 23 8 12 8Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol></svg>
+<header><div class="brand"><svg aria-hidden="true"><use href="#gift"/></svg>giftGTM</div><span class="pill">Prywatne demo</span></header>
+<main>
+<aside>
+  <svg class="hero-icon" aria-hidden="true"><use href="#gift"/></svg>
+  <img alt="" hidden>
+  <div><span class="label">Prezent urodzinowy</span><h2 id="product">Niespodzianka dla Ciebie</h2><small id="valid"></small></div>
+</aside>
+<section>
+  <div aria-live="polite"><h1>Otwieramy zaproszenie…</h1><p id="lead"></p></div>
+  <div id="picker" hidden>
+    <nav hidden><button id="mapTab" aria-pressed="false">Mapa InPost</button><button id="listTab" aria-pressed="true">Lista punktów</button></nav>
+    <iframe title="Mapa testowa InPost" hidden></iframe>
+    <div id="list">
+      <form><input type="search" aria-label="Miasto, kod pocztowy lub kod Paczkomatu" placeholder="Miasto, kod pocztowy lub punkt" maxlength="60" minlength="2" required><button>Szukaj</button></form>
+      <p id="notice" role="status">Wypróbuj np. Warszawa, Poznań lub Kraków.</p>
+      <div id="results"></div>
+    </div>
+    <div id="chosen" hidden></div>
+    <button id="confirm" class="primary" disabled>Potwierdzam wybór</button>
+    <button id="decline" class="link">Rezygnuję z prezentu</button>
+  </div>
+  <div id="refuse" hidden>
+    <p>Po rezygnacji nie będzie można wybrać punktu z tego zaproszenia.</p>
+    <div class="row"><button id="back">Wróć</button><button id="cancel" class="primary">Potwierdzam rezygnację</button></div>
+  </div>
+  <div id="finalPoint"></div>
+  <div id="status"></div>
+  <button id="resume" class="primary" hidden>Kontynuuj test</button>
+  <p id="error" role="alert"></p>
+</section>
+</main>
+<footer>Test w środowisku InPost Sandbox. Adresy punktów są przykładowe. Bez płatności i rzeczywistej wysyłki.</footer>
+</body>
+</html>

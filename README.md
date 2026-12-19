@@ -15,6 +15,15 @@ Otwórz repozytorium w Codexie z dostępnym Node.js. Pierwszą próbę możesz u
 - **Nazwisko** zmienia kartę. Kliknij ilustrację, żeby ją powiększyć. Pod przyciskami znajdziesz szczegóły oferty i relacji.
 - **KUP (demo)** pokazuje symulację dla wybranej osoby. Nie składa zamówienia, nie zapisuje zgody ani nie obciąża konta.
 - **Szukaj nowego prezentu** otwiera prośbę do Codexa o inną propozycję. Dotychczasowy produkt zostaje wykluczony dla tej osoby. Jeśli aplikacja nie obsługuje akcji z planszy, skopiuj wyświetlony tekst do czatu.
+- **Przygotuj zaproszenia urodzinowe** zbiera wybrane produkty z całej planszy, pomija osoby bez oferty i sprawdza sumę. Codex przygotowuje podgląd wiadomości. Wysłanie wymaga wskazania odbiorców i wyraźnego polecenia.
+
+## Prywatny test odbioru
+
+Uruchom `node giftGTM-demo/delivery/local.mjs` i otwórz link z terminala. Możesz wyszukać testowy Paczkomat, potwierdzić go lub zrezygnować. Ten podgląd działa lokalnie i nie wymaga kluczy.
+
+> Zatwierdzam do symulacji propozycje urodzinowe z planszy. Przygotuj osobne linki z terminem ważności i podgląd maili według giftGTM-demo/delivery/README.md. Sprawdź sumę z dostawą. Pomiń osoby bez dopasowania. Nie wysyłaj wiadomości ani niczego nie kupuj.
+
+[Instrukcja prywatnego demo z e-mailem, Geowidget, Goody Sandbox i ShipX Sandbox](giftGTM-demo/delivery/README.md)
 
 ## Próba z GTM Brainem
 

@@ -9,3 +9,8 @@ giftGTM-demo-brain/
 **/giftgtm-urodziny*.html
 **/reviews*.json
 **/notes*.json
+**/delivery/dist/
+**/delivery/.openai/
+**/delivery/*.sqlite*
+**/delivery/links*.json
+**/delivery/points.json

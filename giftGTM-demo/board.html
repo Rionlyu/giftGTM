@@ -125,6 +125,7 @@
     }
     #giftgtm-review .buy:focus-visible {outline-color:var(--paper);outline-offset:-5px}
     #giftgtm-review .actions button:disabled {opacity:.65;cursor:wait}
+    #giftgtm-review .actions .invite {width:100%;margin-top:9px;color:var(--violet);background:var(--tint)}
     #giftgtm-review .action-note {font-size:12px;color:var(--quiet);margin-top:8px;text-align:center}
     #giftgtm-review .feedback {
       margin-top:12px;padding:14px 16px;border-radius:11px;background:var(--tint)
@@ -255,6 +256,7 @@
         Szukaj nowego prezentu
       </button>
     </div>
+    <button class="invite" type="button" hidden>Przygotuj zaproszenia</button>
     <p id="giftgtm-hint" class="action-note"></p>
     <div aria-live="polite">
       <div id="giftgtm-receipt" class="feedback" hidden>
@@ -313,6 +315,11 @@
 
   const buy = get('.buy')
   const search = get('.search')
+  const invite = get('.invite')
+  const batch = cards.filter(c => c.product && c.occasion === 'urodziny')
+  const sum = batch.reduce((n,c) => n + c.total,0)
+  invite.hidden = !batch.length
+  invite.textContent = 'Przygotuj zaproszenia urodzinowe (' + batch.length + ') · ' + money(sum)
   const receipt = get('#giftgtm-receipt')
   const fallback = get('.fallback')
   const command = get('#giftgtm-command')
@@ -345,10 +352,19 @@
       'Pokaż planszę (' + (birthdaysOnly ? 'tylko urodziny' : 'wszystkie okazje') + ') z wybraną osobą ' +
       card.id + '. Pozostałe propozycje pozostaw bez zmian. Bez zakupów, zapisu zgód i wysyłki.'
   }
-  search.addEventListener('click', async () => {
-    if (search.disabled || !current?.canSearch) return
+  search.addEventListener('click', () => {
+    if (current?.canSearch) ask(search,searchPrompt(current),'Szukaj nowego prezentu dla ' + current.id)
+  })
+  invite.addEventListener('click', () => {
+    const approved = batch.map(c => ({id:c.id,sku:c.product.sku}))
+    ask(invite,'giftGTM, przygotuj prywatne zaproszenia testowe zgodnie z delivery/README.md. ' +
+      'Data ' + date + ', tryb ' + source + '. Zatwierdzam do symulacji ' +
+      JSON.stringify({approved,total:sum}) + '. Pokaż podgląd wiadomości. Bez wysłania maili i bez zakupów.',
+      'Przygotuj zaproszenia urodzinowe')
+  })
+  async function ask(button,prompt,title) {
+    if (button.disabled) return
     const card = current
-    const prompt = searchPrompt(card)
     showReceipt(false)
     // The host can acknowledge a request without actually presenting the chat dialog.
     command.value = prompt
@@ -357,15 +373,15 @@
       command.focus()
       return
     }
-    search.disabled = true
+    button.disabled = true
     try {
-      await window.openai.sendFollowUpMessage({prompt, title:'Szukaj nowego prezentu dla ' + card.id})
+      await window.openai.sendFollowUpMessage({prompt, title})
     } catch {
       if (current === card && !fallback.hidden) command.focus()
     } finally {
-      search.disabled = false
+      button.disabled = false
     }
-  })
+  }
 
   const photo = get('.photo')
   function zoom(expanded) {
@@ -408,7 +424,7 @@
     command.value = ''
     buy.hidden = !p
     search.hidden = !card.canSearch
-    get('.actions').hidden = !p && !card.canSearch
+    get('.actions').hidden = !p && !card.canSearch && !batch.length
     show('.action-note', [p && 'KUP to tylko symulacja.', card.canSearch &&
       'Wyszukiwanie otwiera prośbę do Codexa.'].filter(Boolean).join(' '))
     const src = images[p?.sku]
