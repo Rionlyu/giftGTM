@@ -1,5 +1,13 @@
 # Odbiór prezentu w prywatnym demo
 
+## Szybka prezentacja offline
+
+W folderze `giftGTM-demo` uruchom `node delivery/quick.mjs`. Otwórz `delivery/dist/giftgtm-demo.html` w przeglądarce. Zdjęcie i przykładowe punkty są osadzone w pliku. Symulacja obejmuje wybór punktu, zamówienie, nadanie, odbiór i ponowny pokaz. Można też zrezygnować. Rozpoczyna się od prezentu PG-725, bez sprawdzania tokenów zaproszeń i bez zapisywania decyzji na serwerze.
+
+Na prywatnym Sites użyj `node quick.mjs --site` zamiast `node build.mjs`, po skopiowaniu plików `quick.html`, `quick.mjs` i katalogu `ilustracje` do projektu z manifestem Sites. Ta wersja udostępnia wyłącznie stronę pokazu pod adresem głównym. Wszystkie linki z maili prowadzą wtedy do tej samej prezentacji. Plik `points.json` z lokalnymi przykładami jest opcjonalny.
+
+## Opcjonalny test integracji
+
 Na planszy wybierz **Przygotuj zaproszenia urodzinowe**. Codex przygotuje wiadomości dla osób z dopasowaniem. Odbiorca otwiera własny link, wyszukuje punkt i potwierdza wybór albo rezygnuje. Samo otwarcie linku nie zapisuje decyzji.
 
 Wszystkie zewnętrzne wywołania w kodzie prowadzą do środowisk testowych. Goody Sandbox i ShipX Sandbox tworzą dwa osobne rekordy. Nie ma płatności, zamówienia kuriera ani fizycznego przekazania paczki z Goody do InPost. Serwer nigdy nie wysyła adresu e-mail odbiorcy do dostawców.

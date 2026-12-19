@@ -1,0 +1,157 @@
+<div id="giftgtm-quick" lang="pl">
+<style>
+#giftgtm-quick{color-scheme:light dark;--paper:light-dark(#fff,#201e29);--ink:light-dark(#201c32,#f5f2ff);--sub:light-dark(#625c72,#c3bdd5);--line:light-dark(#e2dfee,#484354);--accent:light-dark(#5b33c7,#c2adff);--soft:light-dark(#f0ecff,#34294f);--good:light-dark(#067452,#72e6bb);--action:light-dark(#5d35cf,#bfaaff);--on:light-dark(#fff,#241743);--gold:light-dark(#ffce39,#f7c43e);--metal:light-dark(#443267,#1e1830);--road:light-dark(#c6b7ed,#62577f);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;container-type:inline-size}
+#giftgtm-quick *{box-sizing:border-box}
+#giftgtm-quick [hidden]{display:none!important}
+#giftgtm-quick :is(p,h1,h2,ol){margin:0;padding:0;color:inherit}
+#giftgtm-quick :is(button,input){font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:10px 14px;min-width:0;width:100%}
+#giftgtm-quick button{font-weight:600;cursor:pointer}
+#giftgtm-quick button:hover{filter:brightness(.96)}
+#giftgtm-quick button:disabled{opacity:.55;cursor:default}
+#giftgtm-quick .top{display:flex;align-items:center;padding:17px 24px;gap:10px;border-bottom:1px solid var(--line);font-size:21px;font-weight:750;letter-spacing:-.7px}
+#giftgtm-quick .mark{width:34px;height:34px;background:var(--action);color:var(--on);border-radius:11px;padding:6px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round}
+#giftgtm-quick .tag{font-weight:650;font-size:12px;letter-spacing:.03em;padding:4px 10px;background:var(--soft);color:var(--accent);border-radius:16px}
+#giftgtm-quick .layout{display:grid;grid-template-columns:37% 1fr}
+#giftgtm-quick .present{background:var(--soft);padding:26px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+#giftgtm-quick .present img{width:100%;border-radius:16px;aspect-ratio:1;object-fit:cover}
+#giftgtm-quick .fine{font-size:14px;color:var(--sub)}
+#giftgtm-quick .eyebrow{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:7px}
+#giftgtm-quick h2{font-size:clamp(18px,2.7cqw,23px);line-height:1.2;letter-spacing:-.025em;font-weight:700}
+#giftgtm-quick h1{font-size:clamp(23px,3.8cqw,32px);line-height:1.12;letter-spacing:-.035em;font-weight:700;margin-bottom:9px}
+#giftgtm-quick .main{padding:26px;align-self:center;min-width:0}
+#giftgtm-quick input{margin:16px 0 8px}
+#giftgtm-quick .places{display:grid;gap:7px}
+#giftgtm-quick .location{display:flex;align-items:center;gap:12px;text-align:left;font-size:15px;line-height:1.35;padding:10px 12px}
+#giftgtm-quick .location small{font-weight:400;font-size:13px;color:var(--sub);display:block}
+#giftgtm-quick .location:before{content:"";flex:none;width:16px;height:16px;border:1.5px solid var(--line);border-radius:50%}
+#giftgtm-quick .location[aria-pressed=true]{border-color:var(--accent);background:var(--soft)}
+#giftgtm-quick .location[aria-pressed=true]:before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 3px var(--soft)}
+#giftgtm-quick .primary{background:var(--action);color:var(--on);border:0;margin-top:14px;min-height:49px}
+#giftgtm-quick .quiet{color:var(--sub);font-size:14px;padding:7px 0;border:none;background:transparent}
+#giftgtm-quick .footer{text-align:center;padding:13px 15px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
+#giftgtm-quick .locker{width:100%;height:auto;max-height:144px;display:block;margin:10px auto}
+#giftgtm-quick .lid{transition:transform .65s;transform-origin:141px 77px}
+#giftgtm-quick .opened .lid{transform:skewY(-16deg) scaleX(-.42)}
+#giftgtm-quick .steps{list-style:none;display:grid;gap:10px;margin:17px 0}
+#giftgtm-quick .steps li{display:flex;gap:11px;align-items:center;color:var(--sub);font-size:15px}
+#giftgtm-quick .steps li:before{content:"";width:22px;height:22px;display:grid;place-items:center;box-sizing:border-box;background:var(--soft);border-radius:50%;font-weight:700}
+#giftgtm-quick .steps .done{color:var(--ink)}
+#giftgtm-quick .steps .done:before{content:"✓";background:color-mix(in srgb,var(--good) 15%,transparent);color:var(--good)}
+#giftgtm-quick .steps .next:before{content:"•••";color:var(--accent);letter-spacing:1px;font-size:10px}
+#giftgtm-quick .ticket{padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-radius:12px;background:var(--soft)}
+#giftgtm-quick .ticket strong{color:var(--accent);font-size:18px;letter-spacing:.04em}
+@container(max-width:620px){
+#giftgtm-quick .layout{display:block}
+#giftgtm-quick .top{padding:12px 16px}
+#giftgtm-quick .present{flex-direction:row;align-items:center;justify-content:flex-start;padding:15px 16px;gap:14px}
+#giftgtm-quick .present img{width:24%;max-width:96px;border-radius:10px}
+#giftgtm-quick .main{padding:20px 16px 10px}
+#giftgtm-quick .eyebrow{font-size:11px;margin-bottom:5px}
+#giftgtm-quick .locker{max-height:110px}
+}
+@media(prefers-reduced-motion:reduce){#giftgtm-quick .lid{transition:none}}
+</style>
+<div class="top"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8C1 8 6-3 12 8C18-3 23 8 12 8Z"/></svg>giftGTM <span class="tag">Symulacja</span></div>
+<div class="layout">
+  <div class="present"><img src="data:image/jpeg;base64,{{photo}}" alt="Pilot z minutnikiem, etui i odbiornikiem USB-C"><div><span class="eyebrow">Twój prezent urodzinowy</span><h2>Pilot do prezentacji z wibracyjnym minutnikiem</h2></div></div>
+  <div class="main">
+    <div class="picker">
+      <h1>Wybierz Paczkomat</h1>
+      <p class="fine">Prezent już czeka. Wystarczy wskazać punkt odbioru.</p>
+      <input type="search" aria-label="Miasto, kod pocztowy lub numer punktu" placeholder="Miasto, kod pocztowy lub punkt" autocomplete="off">
+      <div class="places" aria-label="Przykładowe punkty"></div>
+      <p class="empty fine" role="status" hidden>Brak takiego punktu w demo. Spróbuj „Warszawa” lub „05-160”.</p>
+      <button class="primary confirm cursor-interaction">Potwierdzam wybór</button>
+      <button class="quiet decline cursor-interaction">Rezygnuję z prezentu</button>
+    </div>
+    <div class="tracking" hidden>
+      <h1 aria-live="polite"></h1>
+      <p class="destination fine"></p>
+      <svg class="locker" viewBox="0 0 320 144" aria-hidden="true">
+        <ellipse cx="160" cy="134" rx="131" ry="7" fill="var(--soft)"/>
+        <g fill="var(--metal)"><rect x="51" y="16" width="218" height="114" rx="6"/><path d="M58 127h12v8H58zm192 0h12v8h-12z"/></g>
+        <rect x="55" y="20" width="210" height="106" rx="3" fill="var(--gold)"/>
+        <path d="M98 20v106m42-106v106m42-106v106m42-106v106M55 46h210M55 73h210M55 100h210" stroke="var(--metal)" stroke-width="2"/>
+        <rect x="140" y="20" height="53" width="42" fill="var(--metal)"/>
+        <rect x="144" y="28" width="34" height="29" rx="3" fill="var(--soft)"/>
+        <path d="m154 43 5 5 10-12" stroke="var(--good)" stroke-width="3" fill="none"/>
+        <rect x="141" y="74" width="40" height="25" fill="var(--metal)"/>
+        <path fill="var(--accent)" d="M147 79h27v19h-27z"/><path d="M160 79v19M147 85h27" stroke="var(--on)" stroke-width="3"/>
+        <g class="lid"><rect x="141" y="74" width="40" height="25" fill="var(--gold)"/><path d="M172 86h5" stroke="var(--metal)" stroke-width="2"/></g>
+        <g stroke="var(--accent)" stroke-linecap="round" stroke-width="3"><path d="M25 47l10 5m-6 15h-9m14 14-8 5m256-32 10-7m0 20h9m-17 14 9 5"/></g>
+      </svg>
+      <ol class="steps"><li>Zamówienie przyjęte</li><li>Paczka nadana</li><li>Paczka gotowa do odbioru</li></ol>
+      <div class="ticket" hidden><span class="fine">Kod demonstracyjny</span><strong>DEMO 725</strong></div>
+      <button class="primary open cursor-interaction">Przyspiesz dostawę</button>
+    </div>
+    <div class="thanks" hidden><h1>Dziękujemy za odpowiedź</h1><p class="fine">Prezent pozostaje u nadawcy.</p></div>
+    <button class="quiet reset cursor-interaction" hidden>Powtórz demo</button>
+  </div>
+</div>
+<div class="footer">Demo giftGTM · Przykładowe punkty · Bez płatności i rzeczywistej wysyłki</div>
+<script type="application/json" class="points">{{points}}</script>
+</div>
+<script>
+(()=>{
+  const root=document.getElementById('giftgtm-quick')
+  const el=s=>root.querySelector(s)
+  const points=JSON.parse(el('.points').textContent)
+  const normalize=s=>s.toLowerCase().replaceAll('ł','l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim()
+  let selected=points[0],phase='pick',timer
+  const save=()=>window.openai?.setWidgetState?.({modelContent:{stage:phase,point:selected?.name??null},privateContent:{query:el('input').value}})?.catch(()=>{})
+  function options(){
+    const term=normalize(el('input').value)
+    const list=points.filter(p=>normalize(p.name+' '+p.address).includes(term)).slice(0,3)
+    if(!list.includes(selected))selected=list[0]
+    el('.places').replaceChildren(...list.map(p=>{
+      const b=document.createElement('button')
+      b.className='location cursor-interaction'
+      b.setAttribute('aria-pressed',String(selected===p))
+      const label=document.createElement('span'),address=document.createElement('small')
+      address.textContent=p.address
+      label.append(p.name,address)
+      b.append(label)
+      b.onclick=()=>{selected=p;options();el('[aria-pressed=true]').focus({preventScroll:true});save()}
+      return b
+    }))
+    el('.empty').hidden=!!selected
+    el('.confirm').disabled=!selected
+    el('.confirm').textContent=selected?'Wybieram '+selected.name:'Wybierz punkt'
+  }
+  function display(next){
+    clearTimeout(timer)
+    phase=next
+    el('.picker').hidden=phase!=='pick'
+    el('.thanks').hidden=phase!=='declined'
+    el('.reset').hidden=phase==='pick'
+    const step=['placed','sent','ready','received'].indexOf(phase)
+    el('.tracking').hidden=step<0
+    if(step<0){options();return}
+    el('.destination').textContent=selected.name+' · '+selected.address
+    el('.tracking h1').textContent=['Prezent zamówiony','Paczka w drodze','Czeka na Ciebie!','Prezent odebrany!'][step]
+    el('.tracking').classList.toggle('opened',step===3)
+    el('.ticket').hidden=step!==2
+    el('.open').hidden=step===3
+    el('.open').textContent=step===2?'Otwórz skrytkę':'Przyspiesz dostawę'
+    root.querySelectorAll('.steps li').forEach((li,i)=>li.className=i<=step?'done':i===step+1?'next':'')
+    if(step<2) timer=setTimeout(()=>{display(step===0?'sent':'ready');save()},1450)
+  }
+  function restore(state){
+    const s=state?.modelContent
+    if(!s||!['pick','declined','placed','sent','ready','received'].includes(s.stage))return
+    const match=points.find(p=>p.name===s.point)
+    if(!match&&s.stage!=='pick'&&s.stage!=='declined')return
+    selected=match||points[0]
+    el('input').value=state.privateContent?.query||''
+    display(s.stage)
+  }
+  el('input').oninput=()=>{options();save()}
+  el('.confirm').onclick=()=>{if(selected){display('placed');save()}}
+  el('.decline').onclick=()=>{display('declined');save()}
+  el('.open').onclick=()=>{display(phase==='ready'?'received':'ready');save()}
+  el('.reset').onclick=()=>{el('input').value='';selected=points[0];display('pick');save()}
+  options()
+  restore(window.openai?.widgetState)
+  window.addEventListener('openai:set_globals',e=>restore(e.detail?.globals?.widgetState))
+})()
+</script>

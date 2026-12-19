@@ -4,6 +4,14 @@ Codex dobiera prezenty na podstawie notatek o relacjach i lokalnego katalogu. Na
 
 Wersja demonstracyjna obejmuje 10 fikcyjnych osób i 10 przykładowych ofert. Nie wymaga konta w sklepie ani kluczy API. **Zakupy i płatności są wyłączone.**
 
+## Szybkie demo bez integracji
+
+Uruchom `node giftGTM-demo/delivery/quick.mjs` i otwórz plik `giftGTM-demo/delivery/dist/giftgtm-demo.html`. Wszystko działa offline, bez kont, kluczy i serwera. Wybierz punkt, obejrzyj symulację dostawy i kliknij **Otwórz skrytkę**. Przycisk **Powtórz demo** rozpoczyna pokaz od początku. Decyzje nie trafiają do systemów dostawców.
+
+### Example prompt for Codex
+
+> Run giftGTM in offline demo mode. I’m giving a three-minute product pitch and want to change slides myself without checking my phone for the time. Show me the presentation remote with a vibrating timer (PG-725), explain why it fits, and check the total against my PLN 500 budget, including delivery. Then open the interactive pickup demo so I can choose a parcel locker, watch the simulated delivery, and open the locker. Don’t send emails, call external APIs, or place real orders.
+
 ## Przykładowy prompt do Codexa
 
 Otwórz repozytorium w Codexie z dostępnym Node.js. Pierwszą próbę możesz uruchomić bez instalacji zależności i bez GTM Braina. Wklej cały akapit.

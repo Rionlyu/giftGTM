@@ -4,6 +4,8 @@ Wszystkie osoby, firmy, daty, przychody, notatki i oferty w tej paczce są fikcy
 
 ## Przykładowy prompt
 
+Do szybkiego pokazu z pilotem PG-725 uruchom `node delivery/quick.mjs` i otwórz `delivery/dist/giftgtm-demo.html`. W trybie szybkiego demo pomiń wysyłkę zaproszeń oraz wszystkie integracje. [Instrukcja symulacji](delivery/README.md)
+
 > Uruchom giftGTM offline na 2026-12-19 zgodnie z giftGTM-demo/README.md. Tylko urodziny w najbliższych 14 dniach. Pokaż w rozmowie planszę z dopasowaniem prezentu do notatki, kosztem z dostawą, limitem i sumą. Dodaj linki do kart ofert. Udostępnij „KUP (demo)” oraz „Szukaj nowego prezentu”. Niczego nie kupuj.
 
 ## Instrukcja dla Codexa
